@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /miululfikri/admin.html
+
+Sitemap: https://miululfikri82.github.io/miululfikri/sitemap.xml
